@@ -1,0 +1,75 @@
+{
+  "_note": "What production stored on 2026-11-27 (ocr_* columns): Google Document AI on the original photos, guess_*() of avpvh-bookkeeping at that time.",
+  "receipts": {
+    "r04": {
+      "date": null,
+      "store": "ALDI",
+      "amount": 59.05
+    },
+    "r05": {
+      "date": "2026-08-08",
+      "store": "Boulangerie-Patisserie",
+      "amount": 53.8
+    },
+    "r06": {
+      "date": "2026-08-06",
+      "store": "Proxy",
+      "amount": 3.0
+    },
+    "r07": {
+      "date": "2026-08-02",
+      "store": "Delhaize Capellen",
+      "amount": 139.98
+    },
+    "r08": {
+      "date": "2026-08-05",
+      "store": "PEPITES",
+      "amount": 31.9
+    },
+    "r09": {
+      "date": "2026-08-04",
+      "store": "Boulangerie Pâtisserie",
+      "amount": 43.0
+    },
+    "r10": {
+      "date": "2026-08-04",
+      "store": "Proxy",
+      "amount": 43.91
+    },
+    "r11": {
+      "date": "2026-08-07",
+      "store": "Cake Marbré Sp",
+      "amount": 48.65
+    },
+    "r13": {
+      "date": "2026-08-07",
+      "store": "Boulangerie-Pâtisserie",
+      "amount": 23.2
+    },
+    "r14": {
+      "date": "2026-08-02",
+      "store": "Description",
+      "amount": 890.83
+    },
+    "r15": {
+      "date": "2026-08-03",
+      "store": "ALDI",
+      "amount": 83.08
+    },
+    "r16": {
+      "date": "2026-08-03",
+      "store": "Boulangerie-Pâtisserie",
+      "amount": 31.7
+    },
+    "r17": {
+      "date": "2026-08-01",
+      "store": "Boulangerie-Pâtisserie",
+      "amount": 11.8
+    },
+    "r18": {
+      "date": "2026-08-06",
+      "store": "LODL",
+      "amount": 890.83
+    }
+  }
+}

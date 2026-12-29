@@ -1,0 +1,89 @@
+{
+  "_note": "Checked by hand by the member who declared them (declaration 7, Luxembourg, August 2026). Store names are as typed and may hold typos; amount and date are what was paid.",
+  "receipts": {
+    "r04": {
+      "image": "images/r04.jpg",
+      "date": "2026-08-01",
+      "store": "ALDI",
+      "amount": 59.05
+    },
+    "r05": {
+      "image": "images/r05.jpg",
+      "date": "2026-08-08",
+      "store": "Boulangerie-Patisserie",
+      "amount": 53.8
+    },
+    "r06": {
+      "image": "images/r06.jpg",
+      "date": "2026-08-06",
+      "store": "Proxy",
+      "amount": 2.99
+    },
+    "r07": {
+      "image": "images/r07.jpg",
+      "date": "2026-08-02",
+      "store": "Delhaize Capellen",
+      "amount": 136.08
+    },
+    "r08": {
+      "image": "images/r08.jpg",
+      "date": "2026-08-05",
+      "store": "Boulangerie-Pâtisserie Jean-Paul Brisbois",
+      "amount": 31.9
+    },
+    "r09": {
+      "image": "images/r09.jpg",
+      "date": "2026-08-04",
+      "store": "Boulangerie Pâtisserie",
+      "amount": 43.0
+    },
+    "r10": {
+      "image": "images/r10.jpg",
+      "date": "2026-08-04",
+      "store": "Proxy Delhaize",
+      "amount": 43.91
+    },
+    "r11": {
+      "image": "images/r11.jpg",
+      "date": "2026-08-07",
+      "store": "Boulangerie-Pâtisserie Paul Brishnis",
+      "amount": 48.65
+    },
+    "r13": {
+      "image": "images/r13.jpg",
+      "date": "2026-08-07",
+      "store": "Boulangerie-Pâtisserie",
+      "amount": 23.2
+    },
+    "r14": {
+      "image": "images/r14.jpg",
+      "date": "2026-08-02",
+      "store": "LIDL",
+      "amount": 69.33
+    },
+    "r15": {
+      "image": "images/r15.jpg",
+      "date": "2026-08-03",
+      "store": "ALDI",
+      "amount": 83.08
+    },
+    "r16": {
+      "image": "images/r16.jpg",
+      "date": "2026-08-03",
+      "store": "Boulangerie-Pâtisserie",
+      "amount": 31.7
+    },
+    "r17": {
+      "image": "images/r17.jpg",
+      "date": "2026-08-01",
+      "store": "Boulangerie-Pâtisserie",
+      "amount": 11.8
+    },
+    "r18": {
+      "image": "images/r18.jpg",
+      "date": "2026-08-06",
+      "store": "LODL",
+      "amount": 91.54
+    }
+  }
+}

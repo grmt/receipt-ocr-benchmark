@@ -34,7 +34,7 @@ claim was made (Google Document AI, extraction of that time). A baseline.
 | Run | Engines |
 |---|---|
 | 2026-11-27-production | Google Document AI (stored fields only) |
-| 2026-12-29 | `google`: Google Document AI, processor in avpvh-bookkeeping's `AVBK_OCR`; `tesseract-nld`: ghcr.io/grmt/tesseract-ocr (Tesseract 5.5.5, `tessdata_best` nld) |
+| 2026-12-29 | `google`: Google Document AI, processor in avpvh-bookkeeping's `AVBK_OCR`. `tesseract-<lang>`: ghcr.io/grmt/tesseract-ocr (Tesseract 5.5.5, `tessdata_best` at ed5410b) with `?lang=nld`, `fra`, `deu`, `fra+deu` and `fra+deu+ltz`, on Hetzner (4 cores): 4–6 s per receipt, at most 213 MB of memory (`fra+deu+ltz`) |
 
 ## Scoring
 
